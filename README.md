@@ -1,5 +1,9 @@
 <p align="center"><img src="assets/banner.png" alt="ChaseGuard" width="100%"></p>
 
+
+> **This repository is archived.** It holds ChaseGuard 1.x–2.x, which were based on [MWCrashFix](https://github.com/x0reaxeax/MWCrashFix) by x0reaxeax (2.x sources and history: branch [`chaseguard-2.0`](../../tree/chaseguard-2.0)).
+> ChaseGuard 3 and later are developed at **[biquiet696/ChaseGuard](https://github.com/biquiet696/ChaseGuard)**, a fork of [mwfixes](https://github.com/GrimMaple/mwfixes) by GrimMaple that contains no MWCrashFix code.
+
 # ChaseGuard
 
 Pursuit crash protection for **Need for Speed: Most Wanted (2005), v1.3**: an ASI plugin that prevents the
